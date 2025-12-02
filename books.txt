@@ -1,0 +1,3 @@
+A1,inforsys,dev,false
+A2,TCS,developer,true
+A3,Wipro,devel,false
